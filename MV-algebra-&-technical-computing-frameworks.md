@@ -1,5 +1,3 @@
-LibNT and NTToolbox allow you to program directly in numeric tensor (NT) algebra. Whoa, whoa, you may be thinking. What is numeric tensor (NT) algebra, and why should I care?
-
 Two core components of technical computing are formalism and constructivism. By formalism, we mean an algebra or notation that allows you to express equations that model scientific problems, and their solutions. By constructivism, we mean the software that allows you to reliably compute such equations with real-world numeric values, often at large scales. We call the partnership between formalism and constructivism a framework. Currently, the matrix/vector (MV) framework, made up of MV algebra and MV software, is the dominant paradigm in technical computing. 
 
 Consider MATLAB. Anyone who has used MATLAB knows that it is built with MV algebra in mind. In fact, the core datatype in MATLAB is the matrix. That is because MV algebra is incredibly useful in representing linear equations applied to vectors, i.e., linear algebra. Along with calculus, MV algebra makes up an huge amount of the math you need to perform within engineering and the sciences. 
