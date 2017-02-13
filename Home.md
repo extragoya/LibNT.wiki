@@ -6,5 +6,3 @@ LibNT is a C++ library that allows you to program directly using a variant of Ei
 
 NTToolbox is a MATLAB interface to LibNT's routines, giving you access to the same high-performance routines, but through the MATLAB toolbox. 
 
-
-$$a_{ijk}$$
