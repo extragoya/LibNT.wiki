@@ -5,3 +5,6 @@ LibNT/NTToolbox are libraries designed to allow you quickly perform computations
 LibNT is a C++ library that allows you to program directly using a variant of Einstein notation, we call numeric tensor (NT) algebra. It supports both dense and sparse data of any degree.
 
 NTToolbox is a MATLAB interface to LibNT's routines, giving you access to the same high-performance routines, but through the MATLAB toolbox. 
+
+
+$a_{ijk}$
